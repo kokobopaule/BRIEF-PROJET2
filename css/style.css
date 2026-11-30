@@ -1,0 +1,76 @@
+body{
+    background-color: #9BCAD1;
+    color: black;
+    font-family: system-ui, -apple-system ,'Segoe UI', Inter, Ubuntu, sans-serif;
+    position: absolute;/*pour ne pas que les éléments du site se déplacent au zoomage*/
+}
+.entête{
+   display: flex;  /*sert a ranger les éléments dans un conteneur*/
+   align-items: center; /* centre les élément sur l'axe transversale*/
+   gap: 1rem;/*sert d'espacement entre le logo et le text*/
+}
+
+.bulle{
+    background-color: #7D7575; /* couleur de fond*/
+    color: black; /*couleur du texte*/
+    padding: 10px 40px; /*espace entre le contenu et les bordure*/
+    border-radius: 13px; /* arrondi les bordure*/
+    margin-right: 200px; /* ajoute l'espace à droite de l'élément*/
+    margin-left: 200px; /* ajoute  l'espace à gauche de l'élément*/
+    margin-top: 30px;   /* ajoute l'espace en haut de l'élément*/
+}
+
+.bulle a{
+    background-color: white; /*couleur de fond*/
+    color: #000; /*texte noir au lieu de bleu*/
+    text-decoration: none; /* plus de soulignement*/
+    padding: 10px 40px; /*espace entre le contenu et les bordure*/
+    border-radius: 12px; /*arrondi les bordure*/
+    margin: 80px; /*espace à l'extérieur d'un élément*/
+}
+
+h3{
+    font-weight: normal; /* enlève le gras par défaut*/
+}
+.photo{
+ display: flex;  /*sert a ranger les éléments dans un conteneur*/
+ align-items: center; /* centre les élément sur l'axe transversale*/
+ gap: 32px;/*sert d'espacement entre le logo et le text*/
+}
+
+.bouton a{
+    background-color: white; /*couleur de fond*/
+    color: black;/* couleur du texte*/
+    text-decoration: none; /* plus de soulignement*/
+    padding: 0.312rem 30px; /*espace entre le contenu et les bordure*/
+    border-radius: 30px; /*arrondi les bordure*/
+    margin: 700px; /*espace à l'extérieur d'un élément*/
+}
+h1{
+   background-color:white;/*couleur de fond*/
+   font-weight: normal;/*enlève le gras par defaut*/
+   margin-left: 20px;/*espace gauche à l'extérieur d'un élément*/
+}
+.menu{
+display: flex;  /*sert a ranger les éléments dans un conteneur*/
+ align-items: center; /* centre les élément sur l'axe transversale*/
+ gap: 32px;/*sert d'espacement entre le logo et le text*/
+ margin-left: 450px;
+}
+.fleche{
+    padding-top: 100px;/*espace haut entre le contenu et les bordure*/
+    padding-left: 105px;/*espace gauche entre le contenu et les bordure*/
+}
+.ecrit{
+display: flex;  /*sert a ranger les éléments dans un conteneur*/
+text-align: center; /* centre les élément sur l'axe transversale*/
+gap: 40px;/*sert d'espacement entre le logo et le text*/
+padding-left: 30px;/*espacement gauche entre le contenu et les bordure*/
+}
+
+.photo2{
+ display: flex;  /*sert a ranger les éléments dans un conteneur*/
+ align-items: center; /* centre les élément sur l'axe transversale*/
+ gap: 55px;/*sert d'espacement entre le logo et le text*/
+
+}
