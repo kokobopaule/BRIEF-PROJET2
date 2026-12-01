@@ -75,3 +75,7 @@ padding-left: 30px;/*espacement gauche entre le contenu et les bordure*/
 
 }
 
+.sub{
+    display: flex;
+    gap: 500px;
+}
