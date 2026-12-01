@@ -42,11 +42,11 @@ h3{
     background-color: white; /*couleur de fond*/
     color: black;/* couleur du texte*/
     text-decoration: none; /* plus de soulignement*/
-    padding: 0.312rem 30px; /*espace entre le contenu et les bordure*/
+    padding: 5px 30px; /*espace entre le contenu et les bordure*/
     border-radius: 30px; /*arrondi les bordure*/
     margin: 700px; /*espace à l'extérieur d'un élément*/
 }
-h1{
+.menu h1{
    background-color:white;/*couleur de fond*/
    font-weight: normal;/*enlève le gras par defaut*/
    margin-left: 20px;/*espace gauche à l'extérieur d'un élément*/
@@ -74,3 +74,4 @@ padding-left: 30px;/*espacement gauche entre le contenu et les bordure*/
  gap: 55px;/*sert d'espacement entre le logo et le text*/
 
 }
+
