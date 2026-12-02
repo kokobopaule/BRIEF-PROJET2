@@ -3,11 +3,13 @@ body{
     color: black;
     font-family: system-ui, -apple-system ,'Segoe UI', Inter, Ubuntu, sans-serif;
     position: absolute;/*pour ne pas que les éléments du site se déplacent au zoomage*/
+
 }
 .entête{
    display: flex;  /*sert a ranger les éléments dans un conteneur*/
    align-items: center; /* centre les élément sur l'axe transversale*/
    gap: 1rem;/*sert d'espacement entre le logo et le text*/
+
 }
 
 .bulle{
@@ -18,6 +20,7 @@ body{
     margin-right: 200px; /* ajoute l'espace à droite de l'élément*/
     margin-left: 200px; /* ajoute  l'espace à gauche de l'élément*/
     margin-top: 30px;   /* ajoute l'espace en haut de l'élément*/
+    
 }
 
 .bulle a{
@@ -36,6 +39,13 @@ h3{
  display: flex;  /*sert a ranger les éléments dans un conteneur*/
  align-items: center; /* centre les élément sur l'axe transversale*/
  gap: 32px;/*sert d'espacement entre le logo et le text*/
+}
+.photo img {
+    transition: filter(0.7  ease 0s);
+}
+.photo img:hover{
+    transform: translateY(-4px) scale(1.05);
+    
 }
 
 .bouton a{
@@ -76,6 +86,6 @@ padding-left: 30px;/*espacement gauche entre le contenu et les bordure*/
 }
 
 .sub{
-    display: flex;
-    gap: 500px;
+    display: flex;/*sert a ranger les éléments dans un conteneur*/ 
+    gap: 500px;/*sert a ranger les éléments dans un conteneur*/
 }
