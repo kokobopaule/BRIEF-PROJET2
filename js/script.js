@@ -1,4 +1,11 @@
-// Afficher l'écriture et la photo sur la page d'acceuil
-const ecritureAcceuil = "Plant digital nursery est un projet qui associe la conduite réelle d'une pépinière à  sa présentation sous forme de site web ce projet a  pour but de présenter la conduite d'une pépinière étape clé où la plante est la plus fragile et où se joue la réussite de la culture En suivant la germination, la croissance des jeunes plants et leur préparation au repiquage, il relie les connaissance en physiologie végétale à un site web statique qui rend le savoir agricole clair, structuré et accessible en combinant compétences de terrain et compétences numériques" ;
-ecritureAcceuil= <img src="images/acceuil.svg" alt="image deco"></img>
-document.querySelector("#ecriture-acceuil").textContent = ecritureAcceuil;
+// ========Selection des éléments===========
+const bouton = document.querySelector("#bouton");
+const menu = document.querySelector("#menu");
+const ecrit = document.querySelector("#ecrit");
+const photo2 = document.querySelector("#photo-lien");
+const sub = document.querySelector("#photo-video");
+
+
+
+document.getElementById("ecrit").style.color = "black";
+
