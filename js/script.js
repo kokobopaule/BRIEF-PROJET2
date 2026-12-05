@@ -15,8 +15,11 @@ document.addEventListener("click", function (){
     document.body.style.backgroundColor = "";
 });
 
-// pour ajouter un text avec notre Id
+// pour changer le  text de mon  Id
 //const lire = document.querySelector("#ecrit");
 //console.log(lire);
 //lire.textContent = "substra réussi";
+
+
+
 
